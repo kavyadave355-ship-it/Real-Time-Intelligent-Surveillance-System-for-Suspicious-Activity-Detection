@@ -1,0 +1,10 @@
+Parameter,Value
+Frame Extraction Rate,5 FPS
+Frame Resolution,320 x 320
+Clip Duration,5 seconds
+Frames per Full Clip,25
+Lighting Enhancement,CLAHE
+Aspect Ratio,Preserved with padding
+Video Processing Library,OpenCV
+Programming Language,Python
+Dataset Splits,"Train, Validation, Test"

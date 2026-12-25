@@ -1,0 +1,7 @@
+Category,Total_Videos,Extracted_Frames,Total_Clips
+E01_Normal,325,93924,3880
+E02_Theft,195,54166,2224
+E03_Fighting,150,63550,2602
+E04_Robbery,150,70475,2894
+E05_Vandalism,100,48896,1992
+E06_Burglary,100,78562,3193

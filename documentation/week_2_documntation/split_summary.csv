@@ -1,0 +1,4 @@
+Split,Total_Videos,Extracted_Frames,Total_Clips
+Test,155,59274,2423
+Train,713,297926,12207
+Validation,152,52373,2155
